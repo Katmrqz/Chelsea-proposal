@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chelsea, Will You Be My Wife?</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg">
+    <div class="noise"></div>
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot"></span>
+      <span class="brand-text">A Love Note</span>
+    </div>
+    <button class="ghost" id="musicBtn" aria-label="Toggle music">
+      <span class="musicIcon">♪</span> <span id="musicLabel">Music: Off</span>
+    </button>
+  </header>
+
+  <main class="wrap">
+    <section class="hero card">
+      <div class="hero-text">
+        <p class="kicker">a question, with love</p>
+
+        <h1 class="title">
+          <span class="name" id="herName">Chelsea Cabigting</span>,
+          <br/>
+          <span class="thin">will you be my wife?</span>
+        </h1>
+
+        <p class="subtitle" id="noteText">
+          We met on Discord, and in the quiet of your messages, I found a kind of peace I didn’t know I was looking for.
+          <br><br>
+          I love the way you move through life with purpose — especially when you run.
+There’s something beautiful about your steadiness, your discipline, and the quiet strength you carry.
+          <br><br>
+          I want to build a life with you: simple, honest, and full of moments that feel like home.
+        </p>
+
+        <div class="cta-row">
+          <button class="btn primary" id="yesBtn">Yes</button>
+          <button class="btn secondary" id="noBtn">Not yet</button>
+        </div>
+
+        <p class="hint">Press <strong>Y</strong> to celebrate.</p>
+      </div>
+
+      <div class="hero-media">
+        <div class="photo-card">
+          <div class="photo" id="mainPhoto" role="img" aria-label="Main photo"></div>
+          <div class="photo-caption">
+            <div class="caption-title">Us, always</div>
+            <div class="caption-sub">A few moments I want to keep</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="memories">
+      <div class="section-head">
+        <h2>What I love about you</h2>
+        <p>Small things. Real things.</p>
+      </div>
+
+      <div class="grid">
+        <article class="tile">
+          <h3>Your discipline</h3>
+          <p>The way you commit — to your runs, your goals, your growth — is beautiful.</p>
+        </article>
+        <article class="tile">
+          <h3>Your softness</h3>
+          <p>You’re strong, but you’re gentle. You make things feel safe.</p>
+        </article>
+        <article class="tile">
+          <h3>Your presence</h3>
+          <p>You make ordinary days feel lighter — just by being in them.</p>
+        </article>
+        <article class="tile">
+          <h3>Our future</h3>
+          <p>I want a life with you that feels steady, peaceful, and true.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery card">
+      <div class="section-head">
+        <h2>Our moments</h2>
+      </div>
+
+      <div class="gallery-grid" aria-label="Photo gallery">
+        <div class="g" style="--i:1"></div>
+        <div class="g" style="--i:2"></div>
+        <div class="g" style="--i:3"></div>
+        <div class="g" style="--i:4"></div>
+        <div class="g" style="--i:5"></div>
+        <div class="g" style="--i:6"></div>
+      </div>
+
+      <div class="gallery-help">
+          <ol>
+          </ol>
+      </div>
+    </section>
+
+    <section class="final card">
+      <div class="section-head">
+        <h2>A promise</h2>
+        <p id="promiseText">
+          Chelsea, I promise to love you with steadiness — in the quiet days and the hard ones.
+          To support your goals, protect your peace, and choose you with the same certainty,
+          over and over again.
+        </p>
+      </div>
+
+      <div class="signature">
+        <span>—</span>
+        <strong id="yourName">YOUR NAME</strong>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>Made with intention.</span>
+    </footer>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div class="ring">💍</div>
+        <h3 id="modalTitle">She said yes.</h3>
+        <p id="modalMsg">Thank you for choosing me. I love you.</p>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn primary" id="confettiBtn">Celebrate</button>
+        <button class="btn secondary" id="closeBtn">Close</button>
+      </div>
+
+      <p class="tiny">Tip: Press <strong>Y</strong> anytime.</p>
+    </div>
+  </div>
+
+  <audio id="bgMusic" loop></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
